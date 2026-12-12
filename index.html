@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhanush Rathnashekar | Supply Chain, Procurement & Operations</title>
+<meta name="description" content="Portfolio of Dhanush Rathnashekar: procurement, inventory and supply chain analytics. Work experience, projects, tools and certifications.">
+<meta property="og:title" content="Dhanush Rathnashekar | Supply Chain, Procurement & Operations">
+<meta property="og:description" content="Procurement, inventory and supply chain analytics portfolio.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dhanushrathnashekar.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Archivo:wdth,wght@75..125,500..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~1080px). A framing brief opens the page, then the homepage itself. A role lens highlights what to lead with for each job family. Amber = you fill in or confirm; teal = framing notes. */
+:root{
+  --bg:#f3f0ec; --surface:#fbfaf8; --ink:#1a1a1a; --muted:#6f6f62; --line:#ddd8cf;
+  --accent:#b9573d; --accent-soft:#f4e3dc; --band:#c8644a; --band-ink:#fff8f4; --ph:#a35f00; --ph-bg:#fff6e5; --ph-line:#e7b45c;
+  --good:#3f7a4f; --work:#1a1a1a;
+  --serif:"DM Serif Display",Georgia,"Times New Roman",serif;
+  --display:"Archivo","Arial Narrow",system-ui,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#181614; --surface:#211e1b; --ink:#efe9e2; --muted:#a8a294; --line:#37322c;
+  --accent:#e58a6f; --accent-soft:#3a2620; --band:#b9573d; --band-ink:#fff8f4; --ph:#f2b45a; --ph-bg:#2b2213; --ph-line:#7a5a26;
+  --good:#7fc28f; --work:#efe9e2; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#181614; --surface:#211e1b; --ink:#efe9e2; --muted:#a8a294; --line:#37322c;
+  --accent:#e58a6f; --accent-soft:#3a2620; --band:#b9573d; --band-ink:#fff8f4; --ph:#f2b45a; --ph-bg:#2b2213; --ph-line:#7a5a26;
+  --good:#7fc28f; --work:#efe9e2; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:750;font-stretch:90%;letter-spacing:-.01em}
+h3{font-size:1.12rem;font-weight:650}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--mono)}
+.ph{background:var(--ph-bg);color:var(--ph);border:1px dashed var(--ph-line);border-radius:4px;padding:0 .35em;font-size:.95em}
+.note{display:flex;gap:.6rem;background:var(--note-bg);color:var(--note);border-radius:8px;padding:.7rem .9rem;font-size:.88rem;line-height:1.5;margin-top:1rem}
+.note b{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;flex:none;padding-top:.15rem}
+body.clean .note,body.clean .brief,body.clean .mockbar-legend{display:none}
+
+/* top bar */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink)}
+.mockbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--ink);color:var(--bg)}
+.mockbar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;padding-block:.55rem;font-size:.85rem}
+.mockbar strong{font-family:var(--mono);font-weight:500;letter-spacing:.06em}
+.mockbar-legend{display:flex;gap:.8rem;flex-wrap:wrap;opacity:.9}
+.sw{display:inline-block;width:.8em;height:.8em;border-radius:2px;vertical-align:-.05em;margin-right:.3em}
+.mockbar .ctrls{margin-left:auto;display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}
+.mockbar button{font:inherit;font-size:.8rem;background:transparent;color:var(--bg);border:1px solid currentColor;border-radius:999px;padding:.2rem .7rem;cursor:pointer;opacity:.75}
+.mockbar button[aria-pressed="true"]{opacity:1;background:var(--bg);color:var(--ink)}
+.mockbar .lbl{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+
+/* lens */
+[data-lens]{transition:opacity .2s ease}
+body[data-active-lens] [data-lens].dim{opacity:.32}
+body[data-active-lens] [data-lens].lit{box-shadow:inset 3px 0 0 var(--accent)}
+li.lit{padding-left:.4rem}
+
+/* framing brief */
+.brief{background:var(--surface);border-bottom:1px solid var(--line)}
+.brief .wrap{padding-block:2rem 2.2rem}
+.brief h2{font-size:1.5rem}
+.brief-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.2rem}
+.bcard{border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;min-width:0;font-size:.92rem}
+.bcard h3{font-size:1rem;margin-bottom:.4rem}
+.bcard p,.bcard ol,.bcard ul{margin:0;color:var(--muted)}
+.bcard ol,.bcard ul{padding-left:1.1rem}
+.thesis{font-family:var(--display);font-stretch:95%;font-weight:650;font-size:1.25rem;line-height:1.35;margin-top:.8rem;max-width:62ch}
+.fix{margin-top:1rem;border:1.5px solid var(--ph-line);background:var(--ph-bg);color:var(--ph);border-radius:10px;padding:.8rem 1rem;font-size:.9rem}
+
+/* nav */
+nav.site{border-bottom:1px solid var(--line);background:var(--surface)}
+nav.site .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;align-items:center;padding-block:.8rem}
+nav.site .brand{font-family:var(--display);font-weight:800;font-stretch:85%;font-size:1.1rem;margin-right:auto;color:var(--ink);text-decoration:none}
+nav.site a:not(.brand){color:var(--muted);text-decoration:none;font-size:.92rem}
+nav.site a:not(.brand):hover{color:var(--accent)}
+
+/* hero */
+.hero{padding-block:3rem 2rem}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:2.5rem;align-items:start}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:800;font-stretch:80%;line-height:1;letter-spacing:-.02em}
+.hero .role{font-family:var(--display);font-weight:600;font-size:clamp(1.1rem,2.2vw,1.45rem);color:var(--accent);margin-top:.8rem;line-height:1.35}
+.hero p.lede{max-width:62ch;color:var(--muted);font-size:1.03rem;margin:1rem 0 0}
+.proof{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-top:1.2rem}
+.proof div{font-size:.85rem;color:var(--muted)}
+.proof b{display:block;font-family:var(--display);font-size:1.5rem;font-stretch:85%;color:var(--ink);line-height:1.1}
+.cta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.btn{display:inline-block;padding:.55rem 1.1rem;border-radius:6px;font-weight:600;font-size:.92rem;text-decoration:none;border:1.5px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--surface)}
+.btn.ghost{color:var(--accent)}
+/* photo slot: shows photo.jpg when it exists in the site folder, otherwise initials */
+.hero-side{display:grid;gap:1.1rem;min-width:0}
+.photo{position:relative;width:min(220px,60%);aspect-ratio:1;margin:0 auto;border-radius:50%;background:var(--accent-soft);border:2px dashed var(--accent);display:grid;place-items:center;overflow:hidden}
+.photo .initials{font-family:var(--serif);font-size:3.2rem;color:var(--accent);letter-spacing:.04em}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo.has-img{border-style:solid}
+.facts{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.1rem 1.2rem;display:grid;gap:.75rem;font-size:.92rem;margin:0}
+.facts div{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:.6rem}
+.facts dt{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:.2rem}
+.facts dd{margin:0}
+
+/* career path */
+.path{margin-top:2.2rem;overflow-x:auto;padding-bottom:.3rem}
+.path ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(140px,1fr));min-width:860px;position:relative}
+.path ol::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.path li{position:relative;padding:1.6rem .8rem 0 0}
+.path li::before{content:"";position:absolute;top:3px;left:0;width:14px;height:14px;border-radius:50%;background:var(--surface);border:3px solid var(--accent)}
+.path li.school::before{border-color:var(--muted)}
+.path .yr{font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.path .t{font-family:var(--display);font-weight:700;font-size:.98rem;line-height:1.25;margin-top:.15rem}
+.path .d{font-size:.8rem;color:var(--muted);line-height:1.4;margin-top:.2rem}
+
+/* sections */
+section.block{padding-block:2.6rem;border-top:1px solid var(--line)}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1rem;margin-bottom:1.3rem}
+.head .eyebrow{width:100%}
+.lead{color:var(--muted);max-width:65ch;margin:0}
+
+/* jobs */
+.job{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:1.4rem;padding:1.3rem 0 1.3rem .6rem;border-bottom:1px dashed var(--line)}
+.job:last-of-type{border-bottom:none}
+.job .when{font-family:var(--mono);font-size:.8rem;color:var(--muted);line-height:1.5}
+.job .co{color:var(--muted);font-size:.92rem;margin-top:.1rem}
+.job ul{margin:.6rem 0 0;padding-left:1.1rem}
+.job li{margin:.3rem 0}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.5rem}
+.chip{font-family:var(--mono);font-size:.68rem;background:var(--accent-soft);color:var(--accent);border-radius:3px;padding:.05rem .4rem}
+.chip.sys{background:transparent;border:1px solid var(--line);color:var(--ink)}
+
+/* projects */
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;min-width:0}
+.proj .top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}
+.proj .num{font-family:var(--display);font-weight:800;font-stretch:80%;font-size:2rem;line-height:1;color:var(--accent)}
+.proj .num small{display:block;font-family:var(--body);font-weight:400;font-size:.75rem;color:var(--muted);font-stretch:100%;margin-top:.2rem}
+.proj p{margin:0;font-size:.92rem;color:var(--muted)}
+.proj .tools{display:flex;flex-wrap:wrap;gap:.3rem}
+.proj .tools span{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border-radius:3px;padding:.05rem .4rem}
+.proj .links{margin-top:auto;font-size:.82rem;font-family:var(--mono);overflow-wrap:anywhere}
+.status{font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:.1rem .55rem;white-space:nowrap;border:1px solid currentColor}
+.status.done{color:var(--good)}
+.status.wip{color:var(--ph)}
+.status.course{color:var(--muted)}
+.subhead{font-family:var(--mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:2rem 0 .8rem}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.mini .proj{padding:1rem}
+.mini h3{font-size:1rem}
+
+/* table */
+.tbl{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.9rem}
+th,td{text-align:left;padding:.7rem .9rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500}
+tr:last-child td{border-bottom:none}
+td.code{font-family:var(--mono);white-space:nowrap;color:var(--accent)}
+
+/* tools + skills */
+.toolgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.tg{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;min-width:0}
+.tg h3{font-size:1rem;margin-bottom:.6rem}
+.tg ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;font-size:.9rem}
+.tg li{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline}
+.src{display:flex;gap:.2rem;flex:none}
+.src i{font-style:normal;font-family:var(--mono);font-size:.62rem;width:1.35rem;text-align:center;border-radius:3px;padding:.02rem 0}
+.src .w{background:var(--work);color:var(--surface)}
+.src .p{background:var(--accent);color:var(--surface)}
+.src .c{border:1px solid var(--muted);color:var(--muted)}
+.src .s{border:1px dashed var(--muted);color:var(--muted)}
+.keyline{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--muted);margin-top:.9rem}
+.keyline span{display:flex;gap:.35rem;align-items:center}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.sk{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.1rem 1.2rem;min-width:0}
+.sk h3{margin-bottom:.7rem}
+.sk dl{margin:0;display:grid;gap:.7rem;font-size:.9rem}
+.sk dt{font-weight:600}
+.sk dd{margin:.1rem 0 0;color:var(--muted)}
+.sk dd em{font-style:normal;font-family:var(--mono);font-size:.75rem;color:var(--accent)}
+
+/* certs + edu */
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem}
+.cert{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem;min-width:0;font-size:.9rem}
+.cert .by{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin-top:.3rem}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.edu .card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.1rem 1.2rem;min-width:0}
+.edu .card p{margin:.35rem 0 0;color:var(--muted);font-size:.92rem}
+.pub{margin-top:1rem;padding:1rem 1.2rem;border-left:3px solid var(--accent);background:var(--surface);border-radius:0 8px 8px 0;font-size:.92rem}
+footer{border-top:1px solid var(--line);padding-block:2.4rem 3rem}
+.contact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;font-size:.9rem}
+.contact div{min-width:0;overflow-wrap:anywhere}
+
+@media (max-width:860px){
+  .hero-grid,.projects,.skills,.edu,.brief-grid{grid-template-columns:minmax(0,1fr)}
+  .toolgrid,.certs,.mini{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .contact{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:540px){
+  .toolgrid,.contact,.certs,.mini{grid-template-columns:minmax(0,1fr)}
+  .job{grid-template-columns:minmax(0,1fr);gap:.3rem}
+  .facts div{grid-template-columns:minmax(0,1fr);gap:0}
+  .mockbar .ctrls{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){[data-lens]{transition:none}}
+
+.wt{display:grid;grid-auto-flow:column;grid-auto-columns:64%;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.6rem}
+.wt-step{margin:0;scroll-snap-align:start;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease}
+.wt-step:hover{transform:translateY(-4px);box-shadow:0 14px 30px color-mix(in srgb,var(--ink) 10%,transparent)}
+.wt-shot{aspect-ratio:16/10;max-width:100%;width:100%;display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--accent-soft) 0 12px,transparent 12px 24px);color:var(--muted);font-family:var(--mono);font-size:.75rem;text-align:center;padding:0;border-bottom:1px solid var(--line)}
+.wt-more .wt-shot{padding:1rem}
+.wt-shot a{display:block;width:100%;height:100%}
+.wt-shot img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
+.wt-step figcaption{padding:.8rem 1rem;font-size:.88rem;color:var(--muted)}
+.wt-step figcaption b{display:block;color:var(--ink);font-family:var(--display);margin-bottom:.2rem}
+.wt-note{font-size:.82rem;color:var(--muted);margin:.6rem 0 0}
+@media (max-width:860px){.wt{grid-auto-columns:85%}}
+/* ---- warm editorial skin ---- */
+body{background-color:var(--bg);background-image:radial-gradient(color-mix(in srgb,var(--ink) 7%,transparent) 1px,transparent 1px);background-size:22px 22px}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:0;font-stretch:100%}
+h2{font-size:clamp(1.8rem,3.4vw,2.5rem)}
+.eyebrow{color:var(--accent)}
+nav.site{position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:20;background:transparent;border:0;padding-block:.6rem}
+nav.site .wrap{background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;max-width:1000px;padding-block:.55rem;box-shadow:0 6px 24px color-mix(in srgb,var(--ink) 8%,transparent)}
+nav.site .brand{font-family:var(--serif);font-weight:400;font-size:1.2rem}
+nav.site a:not(.brand){position:relative}
+nav.site a:not(.brand)::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:2px;background:var(--accent);transform:scaleX(0);transition:transform .25s ease;transform-origin:left}
+nav.site a:not(.brand):hover::after,nav.site a.on::after{transform:scaleX(1)}
+nav.site a.on{color:var(--ink)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,6vw,4.4rem);line-height:.98;text-transform:uppercase;letter-spacing:.01em}
+.hero h1 .out{display:block;color:transparent;-webkit-text-stroke:1.5px var(--accent);text-stroke:1.5px var(--accent)}
+.hero .role{color:var(--ink);font-family:var(--body);font-weight:500}
+.hero .role em{font-style:normal;color:var(--accent)}
+.proof b{font-family:var(--serif);font-weight:400;font-size:1.55rem;color:var(--accent)}
+.btn{border-radius:999px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px color-mix(in srgb,var(--accent) 25%,transparent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--band-ink)}
+.facts{border-radius:18px}
+.path li::before{transition:transform .2s ease,background .2s ease}
+.path li:hover::before{transform:scale(1.25);background:var(--accent)}
+.ribbon{margin-block:1rem 0;background:var(--band);color:var(--band-ink);transform:rotate(-1.6deg);overflow:hidden;padding-block:.75rem;box-shadow:0 10px 30px color-mix(in srgb,var(--band) 30%,transparent)}
+.ribbon .track{display:flex;width:max-content;gap:2.6rem;animation:marq 38s linear infinite}
+.ribbon span{font-family:var(--display);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.95rem;white-space:nowrap}
+.ribbon span::before{content:"◆";margin-right:2.6rem;opacity:.55;font-size:.7em}
+.ribbon:hover .track{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+.proj,.tg,.sk,.cert,.edu .card,.facts{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.proj:hover,.tg:hover,.sk:hover,.cert:hover,.edu .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px color-mix(in srgb,var(--ink) 10%,transparent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.proj,.tg,.sk,.cert,.edu .card,.tbl{border-radius:16px}
+.proj .num{font-family:var(--serif);font-weight:400;font-size:1.6rem}
+.projects>.proj:first-child,.projects>.proj:nth-child(4){background:var(--ink);border-color:var(--ink)}
+.projects>.proj:first-child *,.projects>.proj:nth-child(4) *{color:var(--bg)}
+.projects>.proj:first-child .num,.projects>.proj:nth-child(4) .num{color:var(--accent)}
+.projects>.proj:first-child .tools span,.projects>.proj:nth-child(4) .tools span{border-color:color-mix(in srgb,var(--bg) 30%,transparent)}
+.projects>.proj:first-child a{color:var(--accent)}
+.projects>.proj:nth-child(4) .ph{color:var(--ph);background:var(--ph-bg)}
+.job{transition:background .2s ease;border-radius:12px}
+.job:hover{background:color-mix(in srgb,var(--accent-soft) 55%,transparent)}
+.chip{background:var(--accent-soft);color:var(--accent)}
+td.code{color:var(--accent)}
+tbody tr{transition:background .15s ease}
+tbody tr:hover{background:var(--accent-soft)}
+.pub{border-left-color:var(--accent)}
+.reveal{transition:opacity .6s ease,transform .6s ease}
+.js .reveal.pending{opacity:.35;transform:translateY(18px)}
+@media (max-width:640px){nav.site .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:1.1rem;border-radius:999px;margin-inline:12px}nav.site .wrap::-webkit-scrollbar{display:none}nav.site .brand{display:none}nav.site a{white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){.ribbon .track{animation:none}.js .reveal.pending{opacity:1;transform:none}*{transition:none!important}}
+.job li.extra{display:none}.job.open li.extra{display:list-item}
+.more-btn{margin:.3rem 0 .6rem 1.1rem;background:none;border:0;padding:0;font:inherit;font-size:.88rem;font-weight:600;color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+</style>
+</head>
+<body>
+
+<nav class="site" aria-label="Site">
+  <div class="wrap">
+    <a class="brand" href="#top">Dhanush Rathnashekar</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#coursework">Coursework</a>
+    <a href="#tools">Tools</a>
+    <a href="#skills">Skills</a>
+    <a href="#certs">Certifications</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main id="top">
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Procurement · inventory · supply chain analytics</div>
+        <h1>Dhanush <span class="out">Rathnashekar</span></h1>
+        <div class="role">I've run procurement and inventory on the ground, <em>and I build the analytics that make it better.</em></div>
+        <p class="lede">MS in Engineering Management (Northeastern University). Hands-on experience buying from local suppliers, receiving and counting stock, and dispatching orders in Mysuru, India, then running store operations and supply chain analytics in Boston. I run P2P, replenishment, S&amp;OP-style demand planning and supplier negotiation, build analyses in Excel, SQL, Power BI and Python (7 public GitHub projects), and I'm trained in SAP S/4HANA (MM: P2P and inventory management, MRP, O2C, EWM).</p>
+        <div class="proof">
+          <div><b>20–34%</b>lower unit cost through bulk buying</div>
+          <div><b>16%</b>lower monthly procurement cost at a food startup</div>
+          <div><b>2×</b>online orders at a Boston store</div>
+          <div><b>890</b>customers registered on a loyalty app I rolled out</div>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#projects">See my projects</a>
+          <a class="btn ghost" href="https://github.com/DhanushRathnashekar">GitHub</a>
+          <a class="btn ghost" href="Dhanush_Rathnashekar_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+        </div>
+      </div>
+      <div class="hero-side">
+        <!-- PHOTO: upload a square photo named photo.jpg next to index.html and it appears here automatically. -->
+        <figure class="photo" style="margin:0 auto"><span class="initials" aria-hidden="true">DR</span><img src="photo.jpg" alt="Photo of Dhanush Rathnashekar" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()"></figure>
+      <dl class="facts" aria-label="At a glance">
+        <div><dt>Open to</dt><dd>Procurement / Buyer, Inventory or Materials Planner, Supply Chain Analyst, Operations Coordinator</dd></div>
+        <div><dt>Experience</dt><dd>About 3 years in procurement, inventory and retail operations across three industries</dd></div>
+        <div><dt>Based in</dt><dd>Boston, MA</dd></div>
+        <div><dt>Relocation</dt><dd>India and international roles</dd></div>
+        <div><dt>Systems</dt><dd>NRS POS · Zoho Books · Zoho Inventory · Zoho FSM · Excel · SQL · Power BI · Python</dd></div>
+      </dl>
+      </div>
+    </div>
+
+    <div class="path" aria-label="Career path">
+      <ol>
+        <li><div class="yr">2018 – 2020</div><div class="t">Transport operations</div><div class="d">Family charter business: bookings, driver schedules, emergency parts buying</div></li>
+        <li><div class="yr">2020 – 2021</div><div class="t">Sourcing &amp; procurement</div><div class="d">Pure Yields: built the inventory and buying system for a pandemic pivot</div></li>
+        <li><div class="yr">2022 – 2023</div><div class="t">Inventory &amp; operations</div><div class="d">Maruthi Enterprises: POs, receiving, counts, dispatch, service parts</div></li>
+        <li class="school"><div class="yr">2023 – 2025</div><div class="t">MS Engineering Management</div><div class="d">Northeastern: supply chain engineering, OR, Lean, project management</div></li>
+        <li><div class="yr">2025 – 2026</div><div class="t">Supply chain analytics</div><div class="d">Community Dreams (volunteer): SQL, Power BI, Python projects</div></li>
+        <li><div class="yr">2026 – now</div><div class="t">Store operations manager</div><div class="d">Boston store: replenishment, S&amp;OP reviews, RFQs, procure-to-pay, supplier pricing, fulfillment, LoyaltyHub</div></li>
+      </ol>
+    </div>
+  </div>
+</header>
+<div class="ribbon" aria-label="Core skills"><div class="track"><span>Procure-to-pay</span><span>RFQ comparison</span><span>S&amp;OP</span><span>Vendor onboarding</span><span>3-way match</span><span>Supplier negotiation</span><span>Replenishment planning</span><span>Cycle counting</span><span>Demand forecasting</span><span>Safety stock</span><span>ABC analysis</span><span>SQL</span><span>Power BI</span><span>Python</span><span>Zoho Inventory</span><span>NRS POS</span><span>SAP S/4HANA training</span><span>Lean / PDCA</span><span>Procure-to-pay</span><span>RFQ comparison</span><span>S&amp;OP</span><span>Vendor onboarding</span><span>3-way match</span><span>Supplier negotiation</span><span>Replenishment planning</span><span>Cycle counting</span><span>Demand forecasting</span><span>Safety stock</span><span>ABC analysis</span><span>SQL</span><span>Power BI</span><span>Python</span><span>Zoho Inventory</span><span>NRS POS</span><span>SAP S/4HANA training</span><span>Lean / PDCA</span></div></div>
+
+<section class="block" id="experience">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">Work experience</div><h2>Where I've done this for real</h2><p class="lead">Procurement, inventory and operations roles in India and the US, newest first.</p></div>
+
+    <div class="job">
+      <div class="when">Apr 2026 – Present<br>Boston, MA</div>
+      <div>
+        <h3>Store Operations Manager</h3>
+        <div class="co">Independent retail store</div>
+        <ul>
+          <li>Plan replenishment for top sellers from daily POS sales and weekly cycle counts; added safety stock, cutting stockouts from weekly to monthly.</li>
+          <li>Set monthly order quantities in S&amp;OP-style reviews with leadership, using prior-month sales and holiday demand.</li>
+          <li>Compared RFQs on price and lead time and negotiated bulk pricing with nine distributors (20–34% lower unit cost on key SKUs) and free shipping on most orders.</li>
+          <li>Run procure-to-pay end to end: POs, expediting, receiving, three-way matching of goods, POs and invoices, and payment follow-up.</li>
+          <li>Reconcile vendor invoices monthly by distributor in an Excel spend ledger ($70.3K audited May–Sep), resolving shortages, wrong items and transit damage to keep inventory spend accurate.</li>
+          <li>Onboarded distributors with licensing documents and set up the NRS POS item master, mapping SKUs to departments.</li>
+          <li>Doubled phone and DoorDash orders from about 15 to 30 a week, owning picking, packing and fulfillment.</li>
+          <li>Compile daily sales reports by department from NRS POS and LoyaltyHub, comparing units and dollars and using product requests to pick reorders and source new suppliers.</li>
+          <li>Launched LoyaltyHub, a loyalty app built with Replit AI to leadership requirements, and trained 2 staff (890 customers).</li>
+          <li>Lead a team of 3–4 staff and run day-to-day store operations: shift scheduling, shrinkage control and reporting to leadership.</li>
+        </ul>
+        <div class="chips"><span class="chip">Replenishment</span><span class="chip">S&amp;OP</span><span class="chip">RFQ &amp; negotiation</span><span class="chip">Procure-to-pay</span><span class="chip">Vendor onboarding</span><span class="chip">Invoice reconciliation</span><span class="chip">Fulfillment</span><span class="chip sys">NRS POS</span><span class="chip sys">Excel</span><span class="chip sys">Replit AI</span></div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">Oct 2025 – Oct 2026<br>Remote</div>
+      <div>
+        <h3>Supply Chain Analyst (Volunteer)</h3>
+        <div class="co">Community Dreams Foundation</div>
+        <ul>
+          <li>Designed a star-schema SQLite <a href="https://github.com/DhanushRathnashekar/vendor-performance-warehouse">warehouse</a> (3 dimension and 5 fact tables, about 3.87 million rows) from public distributor data and wrote six SQL analyses on vendor spend, lead time, payment timing, freight and supplier risk.</li>
+          <li>Used SQL joins and GROUP BY / HAVING on lead time and days payable to flag 8 vendors holding 34% of spend.</li>
+          <li>Built Power BI <a href="https://github.com/DhanushRathnashekar/vendor-performance-dashboard">vendor</a>, <a href="https://github.com/DhanushRathnashekar/procurement-spend-dashboard">ABC spend</a> and <a href="https://github.com/DhanushRathnashekar/supply-chain-kpi-dashboard">SCOR KPI</a> dashboards in DAX (837 of 4,161 SKUs drove 80% of spend), reconciling every headline figure back to SQL.</li>
+          <li>Modeled <a href="https://github.com/DhanushRathnashekar/demand-forecasting">demand forecasts</a> (1.4% aggregate MAPE on a 92-day holdout vs 19.2% for Holt-Winters) in Python, feeding a 95%-service-level reorder point.</li>
+        </ul>
+        <div class="chips"><span class="chip">Analytics</span><span class="chip">Procurement analytics</span><span class="chip">Inventory planning</span><span class="chip sys">SQL</span><span class="chip sys">Power BI</span><span class="chip sys">Python</span></div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">Aug 2022 – Aug 2023<br>Mysuru, India</div>
+      <div>
+        <h3>Inventory &amp; Operations Associate</h3>
+        <div class="co">Maruthi Enterprises (office equipment sales and service)</div>
+        <ul>
+          <li>Prepared replenishment purchase orders in Zoho Inventory from manager-approved quantities, kept vendor records, and followed up with suppliers on confirmations and delivery dates.</li>
+          <li>Inspected deliveries, recorded receipts and three-way matched POs and invoices in Zoho Books.</li>
+          <li>Performed cycle counts and reconciled SKU- and location-level stock variances, posting root-caused adjustments.</li>
+          <li>Coordinated customer dispatch (SKU and serial checks, delivery documents) and supported service technicians with parts availability and returns.</li>
+        </ul>
+        <div class="chips"><span class="chip">Purchasing</span><span class="chip">Receiving</span><span class="chip">3-way match</span><span class="chip">Cycle counts</span><span class="chip">Dispatch</span><span class="chip sys">Zoho Inventory</span><span class="chip sys">Zoho Books</span><span class="chip sys">Zoho FSM</span></div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">May 2020 – Jul 2021<br>Mysuru, India</div>
+      <div>
+        <h3>Strategic Sourcing &amp; Procurement Associate</h3>
+        <div class="co">Pure Yields (health food delivery startup)</div>
+        <ul>
+          <li>Proposed and ran a hybrid buying model (bulk stock for shelf-stable items, daily ordering for perishables), cutting monthly procurement spend 16%, from about ₹50K to ₹42K.</li>
+          <li>Designed a 3-tier inventory system for 52+ SKUs with reorder points, safety stock and FIFO; waste fell about 15%.</li>
+          <li>Evaluated RFQs from 12+ suppliers on price, MOQ and lead time, and negotiated most from daily cash to 30-day credit.</li>
+          <li>Built an Excel weighted-moving-average forecast to set reorder points, and tracked vendor scorecards (price, quality, on-time delivery), qualifying backup suppliers for key items.</li>
+          <li>Inspected inbound deliveries for shortages and quality, logging discrepancies and reconciling bills in Zoho Books.</li>
+          <li>Kept 95% order fulfillment through COVID disruptions; documented the SOP and trained 2 part-time staff.</li>
+        </ul>
+        <div class="chips"><span class="chip">Sourcing &amp; RFQs</span><span class="chip">Payment terms</span><span class="chip">Vendor scorecards</span><span class="chip">Inventory design</span><span class="chip">Forecasting</span><span class="chip">Receiving inspection</span><span class="chip sys">Zoho Books</span><span class="chip sys">Excel</span></div>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">Mar 2018 – Feb 2020<br>Mysuru, India</div>
+      <div>
+        <h3>Transportation Operations Assistant</h3>
+        <div class="co">Srikanteshwara Motors (family charter business, part-time during B.Tech)</div>
+        <ul>
+          <li>Scheduled drivers and routes, priced charter trips and reconciled daily revenue.</li>
+          <li>Handled emergency parts buying from local suppliers when the mechanic flagged urgent needs.</li>
+        </ul>
+        <div class="chips"><span class="chip">Transport ops</span><span class="chip">Scheduling</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="projects">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">Projects</div><h2>Featured projects</h2><p class="lead">Analytics, planning, materials and implementation work, each with the numbers it produced.</p></div>
+    <div class="projects">
+      <article class="proj">
+        <div class="top"><div class="num">$321.9M<small>of vendor spend analysed</small></div><span class="status done">GitHub</span></div>
+        <h3>Vendor Performance Warehouse and Dashboard</h3>
+        <p>A 3.87M-row SQLite star schema plus a Power BI dashboard on top. Average PO-to-receipt lead time 7.62 days, 35.47 days invoice to payment; 8 vendors (about 34% of spend) flagged for a watch list. Public distributor dataset.</p>
+        <div class="tools"><span>SQL</span><span>Power BI</span><span>DAX</span><span>Python</span></div>
+        <div class="links"><a href="https://github.com/DhanushRathnashekar/vendor-performance-warehouse">warehouse</a> · <a href="https://github.com/DhanushRathnashekar/vendor-performance-dashboard">dashboard</a></div>
+      </article>
+      <article class="proj">
+        <div class="top"><div class="num">1.4%<small>aggregate MAPE, 92-day holdout</small></div><span class="status done">GitHub</span></div>
+        <h3>Demand Forecasting and Reorder Points</h3>
+        <p>913,000 daily sales rows. A growth-adjusted seasonal method beat a plain baseline (4.2%) and Holt-Winters (19.2%), then fed a 95%-service-level reorder point with a lead-time sensitivity check.</p>
+        <div class="tools"><span>Python</span><span>pandas</span><span>statsmodels</span></div>
+        <div class="links"><a href="https://github.com/DhanushRathnashekar/demand-forecasting">demand-forecasting</a></div>
+      </article>
+      <article class="proj">
+        <div class="top"><div class="num">$291<small>to assemble vs $300 to buy</small></div><span class="status course">Refined coursework</span></div>
+        <h3>Truck BOM, MRP and Make-or-Buy</h3>
+        <p>Fixed an inconsistent BOM from the original coursework and rebuilt it in Excel: four-level BOM, three-station assembly line, rolled-up make-vs-buy costs and an MRP schedule for 100 trucks with safety stock, supplier minimums and order multiples. Modeled result: assemble in-house at $291 vs $300 to buy ($900 per batch).</p>
+        <div class="tools"><span>Excel</span><span>BOM</span><span>MRP</span><span>Make-or-buy</span></div>
+        <div class="links"><a href="https://github.com/DhanushRathnashekar/truck-bom-mrp-make-or-buy">truck-bom-mrp-make-or-buy</a></div>
+      </article>
+      <article class="proj">
+        <div class="top"><div class="num">890<small>customers registered (Dec 2026)</small></div><span class="status done">Live in store</span></div>
+        <h3>LoyaltyHub for a Boston Retailer</h3>
+        <p>Gathered the owner's requirements, built the app with Replit AI, trained 2 staff and refined it from cashier feedback. The owner uses purchase patterns and product requests to decide what to stock.</p>
+        <div class="tools"><span>Replit AI</span><span>Requirements</span><span>Training</span></div>
+        <div class="links"><a href="#wt-1">See the walkthrough</a></div>
+      </article>
+    </div>
+
+    <div class="subhead">LoyaltyHub walkthrough · demo data</div>
+    <div class="wt" role="region" aria-label="LoyaltyHub walkthrough">
+      <figure class="wt-step" id="wt-1">
+        <div class="wt-shot"><a href="loyaltyhub/screen-8.png" target="_blank" rel="noopener"><img src="loyaltyhub/screen-8.png" alt="LoyaltyHub dashboard screen with demo data" loading="lazy"></a></div>
+        <figcaption><b>1. Dashboard</b>Store-wide view: customers, revenue, points, online vs cash split, customer segments, busiest day, recent sales, top customers and sales across 20 departments.</figcaption>
+      </figure>
+      <figure class="wt-step" id="wt-2">
+        <div class="wt-shot"><a href="loyaltyhub/screen-1.png" target="_blank" rel="noopener"><img src="loyaltyhub/screen-1.png" alt="LoyaltyHub browse customers screen with demo data" loading="lazy"></a></div>
+        <figcaption><b>2. Browse customers</b>Search 890 registered customers, filter loyal vs regular, and export to Excel.</figcaption>
+      </figure>
+      <figure class="wt-step" id="wt-3">
+        <div class="wt-shot"><a href="loyaltyhub/screen-2.png" target="_blank" rel="noopener"><img src="loyaltyhub/screen-2.png" alt="LoyaltyHub register a customer screen with demo data" loading="lazy"></a></div>
+        <figcaption><b>3. Register a customer</b>Name, phone and optional email; mark as loyal for frequent discounts and exclusive products; referral codes earn both sides 100 points.</figcaption>
+      </figure>
+      <figure class="wt-step" id="wt-4">
+        <div class="wt-shot"><a href="loyaltyhub/screen-6.png" target="_blank" rel="noopener"><img src="loyaltyhub/screen-6.png" alt="LoyaltyHub record a purchase screen with demo data" loading="lazy"></a></div>
+        <figcaption><b>4. Record a purchase</b>Every walk-in sale is logged by department (20, from vape and tobacco to beverages, snacks, medicine, household items and scratch cards) and payment type, and points are awarded at $1 = 1 point.</figcaption>
+      </figure>
+      <figure class="wt-step" id="wt-5">
+        <div class="wt-shot"><a href="loyaltyhub/screen-7.png" target="_blank" rel="noopener"><img src="loyaltyhub/screen-7.png" alt="LoyaltyHub redeem points at checkout screen with demo data" loading="lazy"></a></div>
+        <figcaption><b>5. Redeem points at checkout</b>Staff tick the reward while recording the sale. The summary shows the $5 discount, the amount due and the new balance.</figcaption>
+      </figure>
+      <figure class="wt-step" id="wt-6">
+        <div class="wt-shot"><a href="loyaltyhub/screen-3.png" target="_blank" rel="noopener"><img src="loyaltyhub/screen-3.png" alt="LoyaltyHub customer profile screen with demo data" loading="lazy"></a></div>
+        <figcaption><b>6. Customer profile</b>Points balance, lifetime spend, earned and redeemed points, referral code and full transaction history.</figcaption>
+      </figure>
+      <figure class="wt-step" id="wt-7">
+        <div class="wt-shot"><a href="loyaltyhub/screen-4.png" target="_blank" rel="noopener"><img src="loyaltyhub/screen-4.png" alt="LoyaltyHub customer behavior screen with demo data" loading="lazy"></a></div>
+        <figcaption><b>7. Customer behavior</b>Visits per month, average spend, favourite category and what they buy, used to plan restocking.</figcaption>
+      </figure>
+      <figure class="wt-step" id="wt-8">
+        <div class="wt-shot"><a href="loyaltyhub/screen-9.png" target="_blank" rel="noopener"><img src="loyaltyhub/screen-9.png" alt="LoyaltyHub analytics screen with demo data" loading="lazy"></a></div>
+        <figcaption><b>8. Analytics</b>Revenue, items sold and average ticket for each of the 20 departments, monthly revenue and points issued vs redeemed, used to decide what to reorder.</figcaption>
+      </figure>
+      <figure class="wt-step" id="wt-9">
+        <div class="wt-shot"><a href="loyaltyhub/screen-10.png" target="_blank" rel="noopener"><img src="loyaltyhub/screen-10.png" alt="LoyaltyHub product requests screen with demo data" loading="lazy"></a></div>
+        <figcaption><b>9. Product requests</b>Log what any customer asks for, then move it from pending to ordered, available and notified. Requests point to new suppliers and SKUs.</figcaption>
+      </figure>
+      <figure class="wt-step" id="wt-10">
+        <div class="wt-shot"><a href="loyaltyhub/screen-5.png" target="_blank" rel="noopener"><img src="loyaltyhub/screen-5.png" alt="LoyaltyHub requests per customer screen with demo data" loading="lazy"></a></div>
+        <figcaption><b>10. Requests per customer</b>Each profile keeps its own request history, so staff can text the customer when the item arrives.</figcaption>
+      </figure>
+    </div>
+    <p class="wt-note">Screens recreated from the live app with made-up customers and amounts. No real store records are shown. Scroll sideways for each step.</p>
+
+    <div class="subhead">More projects</div>
+    <div class="mini">
+      <article class="proj"><h3>Procurement Spend ABC Dashboard</h3><p>837 of 4,161 product entries make up about 80% of transaction value. Power BI, DAX, pandas.</p><div class="links"><a href="https://github.com/DhanushRathnashekar/procurement-spend-dashboard">GitHub</a></div></article>
+      <article class="proj"><h3>EOQ Inventory Model</h3><p>EOQ, safety stock and reorder points for 20 SKUs at 95% service level. Python.</p><div class="links"><a href="https://github.com/DhanushRathnashekar/eoq-inventory-model">GitHub</a></div></article>
+      <article class="proj"><h3>Supply Chain KPI Dashboard</h3><p>Two-page Power BI supplier scorecard: quality, lead time, shipping cost, stock; mapped to SCOR.</p><div class="links"><a href="https://github.com/DhanushRathnashekar/supply-chain-kpi-dashboard">GitHub</a></div></article>
+      <article class="proj"><h3>Cutlery Distribution Network and Supplier Risk</h3><p>Rebuilt 25 customer lanes (18,500 pieces) from the anyLogistix output. Supplier 3 carries 44% of volume; an interactive outage model shows network fill of 56%, 78% or 100% at 0, 50 or 100% backup cover.</p></article>
+      <article class="proj"><h3>RFID Inventory Pilot</h3><p>Team of 6. I worked on requirements, RFID technology selection, WBS and schedule. Break-even check: the $286K pilot needs about $75.5K a year in net benefits vs the $80K assumed.</p></article>
+      <article class="proj"><h3>AI Replenishment Copilot</h3><p><span class="status wip">In progress</span> Reorder suggestions with plain-language reasons, on the vendor dataset.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="coursework">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">Coursework</div><h2>Graduate courses that map to the job</h2></div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Code</th><th>Course</th><th>What I can do because of it</th><th>Applied in</th></tr></thead>
+        <tbody>
+          <tr><td class="code">IE 7200</td><td>Supply Chain Engineering</td><td>Network design, forecasting, aggregate planning, MRP, EOQ / safety stock, newsvendor, SCOR</td><td>Truck BOM, cutlery network</td></tr>
+          <tr><td class="code">OR 6205</td><td>Deterministic Operations Research</td><td>LP / ILP, transportation and assignment models, network flows, sensitivity analysis</td><td>Truck model constraints, cutlery network</td></tr>
+          <tr><td class="code">IE 5617</td><td>Lean Concepts and Applications</td><td>VSM, 6S, SIPOC, A3, PDCA, SPC, root cause analysis</td><td>Hoshin Kanri review (X-Matrix, Catchball, PDCA), LAI Lean Academy</td></tr>
+          <tr><td class="code">EMGT 5220</td><td>Project Management</td><td>WBS, Gantt, RACI, risk matrix, EVM, NPV / PI</td><td>RFID pilot</td></tr>
+          <tr><td class="code">EMGT 6225</td><td>Economic Decision Making</td><td>Capital budgeting, IRR, after-tax and replacement analysis, Monte Carlo, decision trees</td><td>RFID break-even, truck cost roll-up</td></tr>
+          <tr><td class="code">IE 6600</td><td>Computation and Visualization for Analytics</td><td>Python data cleaning, dashboards, geospatial maps, PCA and clustering</td><td>Interactive cutlery outage exhibit</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="tools">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">Tools</div><h2>Tools I've learnt and used</h2><p class="lead">Each tool shows where I used it.</p></div>
+    <div class="toolgrid">
+      <div class="tg"><h3>Business systems</h3><ul>
+        <li>Zoho Books <span class="src"><i class="w" title="Work">W</i></span></li>
+        <li>Zoho Inventory, Zoho FSM <span class="src"><i class="w" title="Work">W</i></span></li>
+        <li>NRS POS <span class="src"><i class="w" title="Work">W</i></span></li>
+      </ul></div>
+      <div class="tg"><h3>ERP</h3><ul>
+        <li>SAP S/4HANA: MM (P2P, inventory management), MRP, O2C <span class="src"><i class="s" title="Training">T</i></span></li>
+        <li>SAP EWM (Record of Achievement, Dec 2026) <span class="src"><i class="s" title="Training">T</i></span></li>
+      </ul></div>
+      <div class="tg"><h3>Spreadsheets and data</h3><ul>
+        <li>Excel (forecasts, scorecards, reports) <span class="src"><i class="w" title="Work">W</i><i class="p" title="Project">P</i><i class="c" title="Course">C</i></span></li>
+        <li>SQL (SQLite), star schema <span class="src"><i class="p" title="Project">P</i></span></li>
+        <li>Excel Solver <span class="src"><i class="c" title="Course">C</i></span></li>
+      </ul></div>
+      <div class="tg"><h3>BI and Python</h3><ul>
+        <li>Power BI, DAX, Power Query <span class="src"><i class="p" title="Project">P</i></span></li>
+        <li>Python: pandas, NumPy, statsmodels <span class="src"><i class="p" title="Project">P</i><i class="c" title="Course">C</i></span></li>
+        <li>matplotlib, Plotly, Seaborn <span class="src"><i class="p" title="Project">P</i><i class="c" title="Course">C</i></span></li>
+      </ul></div>
+      <div class="tg"><h3>Optimization and simulation</h3><ul>
+        <li>LINGO, AMPL <span class="src"><i class="c" title="Course">C</i></span></li>
+        <li>anyLogistix <span class="src"><i class="c" title="Course">C</i></span></li>
+        <li>Stella <span class="src"><i class="c" title="Course">C</i></span></li>
+      </ul></div>
+      <div class="tg"><h3>Building and workflow</h3><ul>
+        <li>Replit AI <span class="src"><i class="p" title="Project">P</i></span></li>
+        <li>Git, GitHub, VS Code <span class="src"><i class="p" title="Project">P</i></span></li>
+        <li>MS Project <span class="src"><i class="c" title="Course">C</i></span></li>
+      </ul></div>
+    </div>
+    <div class="keyline">
+      <span><span class="src"><i class="w">W</i></span>used at work</span>
+      <span><span class="src"><i class="p">P</i></span>portfolio or volunteer project</span>
+      <span><span class="src"><i class="c">C</i></span>coursework</span>
+      <span><span class="src"><i class="s">T</i></span>training</span>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="skills">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">Skills</div><h2>What I bring to the role</h2></div>
+    <div class="skills">
+      <div class="sk">
+        <h3>From work experience</h3>
+        <dl>
+          <div><dt>Purchasing and supplier management</dt><dd>PO creation and follow-up, RFQ comparison, price and payment-term negotiation, vendor onboarding, supplier scorecards, backup suppliers <em>Boston store · Pure Yields · Maruthi</em></dd></div>
+          <div><dt>Inventory control</dt><dd>S&amp;OP-style monthly demand reviews, replenishment, reorder points, safety stock, FIFO, goods receipt, cycle counts and reconciliation <em>Boston store · Pure Yields · Maruthi</em></dd></div>
+          <div><dt>Order fulfilment and logistics</dt><dd>Picking, packing and online order fulfillment, dispatch, delivery documents, route sheets, inbound checks for quantity and quality <em>Boston store · Maruthi · Pure Yields · Srikanteshwara</em></dd></div>
+          <div><dt>Reporting</dt><dd>Daily POS sales reports by department, monthly spend reports by distributor, POS item master setup, daily stock updates <em>Boston store · Pure Yields</em></dd></div>
+          <div><dt>Process improvement and rollout</dt><dd>Hybrid buying model, SOPs, staff training, requirements gathering, LoyaltyHub launch, team leadership and shrinkage control <em>Pure Yields · Boston store</em></dd></div>
+        </dl>
+      </div>
+      <div class="sk">
+        <h3>From coursework and projects</h3>
+        <dl>
+          <div><dt>Planning</dt><dd>Demand forecasting, MRP, EOQ, aggregate planning, newsvendor</dd></div>
+          <div><dt>Procurement analytics</dt><dd>Spend and ABC analysis, vendor lead time and payment timing, make-or-buy</dd></div>
+          <div><dt>Data and BI</dt><dd>SQL star schemas, Power BI dashboards, Python analysis, reconciling numbers</dd></div>
+          <div><dt>Network and optimization</dt><dd>LP / ILP, transportation models, facility location, disruption scenarios</dd></div>
+          <div><dt>Lean and project management</dt><dd>VSM, A3, PDCA, SPC, WBS, risk matrix, NPV and break-even</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="certs">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">Certifications</div><h2>Certifications</h2></div>
+    <div class="certs">
+      <div class="cert"><b>CSCMP Supply Chain Foundations: The Essentials</b><div class="by">LinkedIn Learning · Jul 2025</div></div>
+      <div class="cert"><b>LAI Lean Academy®</b><div class="by">Northeastern IE 5617 · Dec 2024</div></div>
+      <div class="cert"><b>Lean Six Sigma Foundations</b><div class="by">LinkedIn Learning · Aug 2025</div></div>
+      <div class="cert"><b>Purchasing Foundations</b><div class="by">LinkedIn Learning · Jun 2026</div></div>
+      <div class="cert"><b>Supply Chain Foundations: Managing the Process</b><div class="by">LinkedIn Learning · Jun 2025</div></div>
+      <div class="cert"><b>Power BI for Beginners</b><div class="by">May 2026</div></div>
+      <div class="cert"><b>Discovering Extended Warehouse Management with SAP S/4HANA</b><div class="by">SAP Learning · Record of Achievement · Dec 2026</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="education">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">Education</div><h2>Education</h2></div>
+    <div class="edu">
+      <div class="card">
+        <h3>MS, Engineering Management</h3>
+        <p>Northeastern University, Boston · Sep 2023 – May 2025</p>
+        <p>Supply chain engineering, operations research, Lean, project management, engineering economics, analytics.</p>
+      </div>
+      <div class="card">
+        <h3>B.Tech, Computer Science Engineering</h3>
+        <p>JSS Science &amp; Technology University, Mysuru · 2018–2022</p>
+        <p>Data structures, DBMS, big data analytics, software engineering.</p>
+      </div>
+    </div>
+    <div class="pub"><div class="eyebrow">Publication</div>Classification and Detection of Phishing URLs using a Machine Learning Approach. <em>IJIRCCE</em>, Vol. 10, Issue 6, June 2022. DOI <span class="mono">10.15680/IJIRCCE.2022.1006142</span>.<p style="margin:.5rem 0 0;color:var(--muted)">My B.Tech final-year project. I trained Random Forest, XGBoost and AdaBoost classifiers to flag phishing web links from features of the URL, then combined them in a voting ensemble that reached 97.3% accuracy. I wrapped the model in a small Python Flask web app that checks a link on demand. It is the same Python, data preparation and model-testing work I now use for demand forecasting.</p></div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="head"><div class="eyebrow">Contact</div><h2>Let's talk</h2></div>
+    <div class="contact">
+      <div><div class="eyebrow">Email</div><span class="mono" style="user-select:all">dhanushrathnashekar@gmail.com</span></div>
+      <div><div class="eyebrow">LinkedIn</div><a href="https://www.linkedin.com/in/dhanush-r-7b7b20353">linkedin.com/in/dhanush-r-7b7b20353</a></div>
+      <div><div class="eyebrow">GitHub</div><a href="https://github.com/DhanushRathnashekar">DhanushRathnashekar</a></div>
+      <div><div class="eyebrow">Résumé</div><a href="Dhanush_Rathnashekar_Resume.pdf" target="_blank" rel="noopener">Download PDF</a></div>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  document.querySelectorAll('section.block .job').forEach(function(job){
+    var li=job.querySelectorAll('ul > li'); if(li.length<=5) return;
+    for(var i=4;i<li.length;i++) li[i].classList.add('extra');
+    var b=document.createElement('button'); b.type='button'; b.className='more-btn';
+    var n=li.length-4, lab=function(){b.textContent=job.classList.contains('open')?'Show less':'Show '+n+' more';};
+    lab(); b.setAttribute('aria-expanded','false');
+    b.onclick=function(){job.classList.toggle('open');b.setAttribute('aria-expanded',job.classList.contains('open'));lab();};
+    job.querySelector('ul').after(b);
+  });
+  var t=document.querySelectorAll('section.block .proj, section.block .job, section.block .tg, section.block .sk, section.block .cert, section.block .tbl, section.block .edu .card');
+  if(!('IntersectionObserver' in window)) return;
+  var vh=window.innerHeight;
+  t.forEach(function(el){el.classList.add('reveal'); if(el.getBoundingClientRect().top>vh) el.classList.add('pending');});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pending');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
+  t.forEach(function(el){if(el.classList.contains('pending')) io.observe(el);});
+  setTimeout(function(){t.forEach(function(el){el.classList.remove('pending')})},4000);
+  var links=[].slice.call(document.querySelectorAll('nav.site a[href^="#"]:not(.brand)'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))}).filter(Boolean);
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){so.observe(s)});
+})();
+</script>
+</body>
+</html>
