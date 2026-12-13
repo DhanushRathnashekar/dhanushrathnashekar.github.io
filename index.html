@@ -91,7 +91,8 @@ nav.site a:not(.brand):hover{color:var(--accent)}
 .hero h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:800;font-stretch:80%;line-height:1;letter-spacing:-.02em}
 .hero .role{font-family:var(--display);font-weight:600;font-size:clamp(1.1rem,2.2vw,1.45rem);color:var(--accent);margin-top:.8rem;line-height:1.35}
 .hero p.lede{max-width:62ch;color:var(--muted);font-size:1.03rem;margin:1rem 0 0}
-.proof{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-top:1.2rem}
+.proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem 1.2rem;margin-top:1.2rem}
+@media (max-width:640px){.proof{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .proof div{font-size:.85rem;color:var(--muted)}
 .proof b{display:block;font-family:var(--display);font-size:1.5rem;font-stretch:85%;color:var(--ink);line-height:1.1}
 .cta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
@@ -307,9 +308,9 @@ tbody tr:hover{background:var(--accent-soft)}
         <p class="lede">MS in Engineering Management (Northeastern). About 3 years buying, receiving and managing stock in Mysuru, India, then running store operations in Boston. I handle P2P, replenishment, demand planning and supplier negotiation, and build analyses in Excel, SQL, Power BI and Python (7 public GitHub projects). Trained in SAP S/4HANA (MM, MRP, O2C, EWM).</p>
         <div class="proof">
           <div><b>20–34%</b>lower unit cost through bulk buying</div>
-          <div><b>16%</b>lower monthly procurement cost at a food startup</div>
-          <div><b>2×</b>online orders at a Boston store</div>
-          <div><b>890</b>customers registered on a loyalty app I rolled out</div>
+          <div><b>4× fewer</b>top-seller stockouts (weekly to monthly) with safety stock</div>
+          <div><b>15 → 30</b>online orders a week at a Boston store</div>
+          <div><b>890</b>customers on a loyalty app I launched</div>
         </div>
         <div class="cta">
           <a class="btn primary" href="#projects">See my projects</a>
